@@ -1,0 +1,7 @@
+有趣：
+- commit 记录的是谁在什么时候改了什么
+- 分支让我可以随便试，不怕搞坏 main
+
+困难：
+- add / commit / push 三步老是记混
+- 不清楚 clone 和 pull 的区别
